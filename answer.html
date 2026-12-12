@@ -150,7 +150,7 @@
   <script>
     const SYSTEM_PROMPTS = {
       mcq: 'A timed MCQ from a browser test. The image contains it. Reply exactly: "Answer: <letter>" then the option text on the next line, then ONE line of reasoning. No preamble.',
-      code: 'A timed coding problem. Output one fenced code block with a complete, runnable solution using the language/signature shown. Then one line with time and space complexity. No preamble.'
+      code: 'A timed coding problem. Output ONLY one fenced code block with a complete, runnable solution using the exact language and signature shown. Use the shortest, cleanest optimal code possible—no unnecessary boilerplate, no redundant helpers, and no extra test/main code unless required. Include ZERO comments (no //, #, /* */, or docstrings) and ZERO explanations, complexity analysis, or text outside the code block.'
     };
 
     const dot = document.getElementById('dot');
